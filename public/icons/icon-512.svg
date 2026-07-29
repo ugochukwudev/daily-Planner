@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" fill="none">
+  <rect width="192" height="192" rx="40" fill="#0A0A0B"/>
+  <rect x="32" y="80" width="128" height="12" rx="6" fill="#1E1E22"/>
+  <rect x="32" y="80" width="80" height="12" rx="6" fill="#00D4AA"/>
+  <text x="96" y="60" text-anchor="middle" font-family="monospace" font-size="20" font-weight="bold" fill="#E8E8EC">DL</text>
+  <text x="96" y="130" text-anchor="middle" font-family="monospace" font-size="11" fill="#6B6B76">DAILY LOAD</text>
+</svg>
